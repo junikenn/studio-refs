@@ -1,7 +1,7 @@
-# yangs-refs
+# studio-refs
 
-Public reference images for YANGS projects, used as inputs for image tools.
-Only venue and reference photos go here: nothing private, no budgets, no people's details.
+Public reference images for every studio project (YANGS so far), used as inputs for image tools.
+Only explicitly public reference material goes here, such as venue and reference photos: nothing private, no budgets, no people's details.
 
 - `venue/hueman-taladnoi/` - photos of Hueman Taladnoi, Bangkok (Garage party venue, Nov 2026). Number plates blurred.
   - 01 entry passage from the street (you walk under the front building)
